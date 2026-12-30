@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <title>background-repeat</title>
+    <style type="text/css">
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      ul li {
+        display: inline-block;
+      }
+      ul li a {
+        display: block;
+        background-image: url("img/tab_sprites.gif");
+        background-repeat: no-repeat;
+        width: 108px;
+        height: 32px;
+        text-indent: -9999px;
+        overflow: hidden;
+      }
+      ul li:nth-child(2) a {
+        background-position: 50% 0;
+      }
+
+      ul li:nth-child(3) a {
+        background-position: right top;
+      }
+      ul li a:hover {
+        background-position-y: 100%;
+      }
+      .pay {
+        display: block;
+        width: 68px;
+        height: 68px;
+        background: url("img/sp_main.6256c747.png") no-repeat -326px -162px;
+        text-indent: -9999px;
+        overflow: hidden;
+      }
+      .next-btn {
+        display: block;
+        width: 19px;
+        height: 28px;
+        border: none;
+        background-color: #fff;
+        text-indent: -9999999em;
+        overflow: hidden;
+        background-image: url(img/sp_main.6256c747.png);
+        background-repeat: no-repeat;
+        background-position: -692px -846px;
+      }
+      .next-btn:hover {
+        background-position-x: -656px;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li><a href="#">스타</a></li>
+      <li><a href="#">프로그램</a></li>
+      <li><a href="#">이슈</a></li>
+    </ul>
+    <a href="#" class="pay">pay</a>
+
+    <button class="next-btn">다음 그림 보기</button>
+  </body>
+</html>
